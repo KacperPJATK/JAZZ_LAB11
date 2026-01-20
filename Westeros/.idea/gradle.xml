@@ -4,6 +4,20 @@
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="21" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/westeros-data" />
+            <option value="$PROJECT_DIR$/westeros-diagnostics-tools" />
+            <option value="$PROJECT_DIR$/westeros-movies-client" />
+            <option value="$PROJECT_DIR$/westeros-updater" />
+            <option value="$PROJECT_DIR$/westeros-web-api" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$/westeros-data" />
         <option name="modules">
           <set>
@@ -41,6 +55,7 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$/westeros-data" />
+            <option value="$PROJECT_DIR$/westeros-diagnostics-tools" />
             <option value="$PROJECT_DIR$/westeros-movies-client" />
             <option value="$PROJECT_DIR$/westeros-updater" />
           </set>
